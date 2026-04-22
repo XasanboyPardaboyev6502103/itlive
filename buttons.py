@@ -1,7 +1,7 @@
-from aiogram.types import InlineKeyboardMarkup,ReplyKeyboardMarkup,KeyboardButton,InlineKeyboardButton
+from aiogram.types import ReplyKeyboardMarkup,KeyboardButton,InlineKeyboardMarkup,InlineKeyboardButton
 
 
-k_button=ReplyKeyboardMarkup(
+birinchi_menu=ReplyKeyboardMarkup(
     keyboard=[
         [KeyboardButton(text="IT haqida"),KeyboardButton(text="IT kurslarimiz")]
     ],
@@ -9,17 +9,9 @@ k_button=ReplyKeyboardMarkup(
 )
 
 
-i_button=InlineKeyboardMarkup(
+kurslarimiz=InlineKeyboardMarkup(
     inline_keyboard=[
-        [
-            InlineKeyboardButton(text="Foundation",callback_data="foundation"),
-            InlineKeyboardButton(text="Frontend",callback_data="frontend")
-         ],
-        [
-            InlineKeyboardButton(text="Backend",callback_data="backend"),
-            InlineKeyboardButton(text="Kiber Xavfsizlik",callback_data="kiber")
-         ],
-
-
+        [InlineKeyboardButton(text="Foundation",callback_data="found"),InlineKeyboardButton(text="Komputer savodxonligi",callback_data="komp")],
+        [InlineKeyboardButton(text="Frontend",callback_data="front"),InlineKeyboardButton(text="Backend",callback_data="back")],
     ]
 )
